@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "73393f37e30edbe4e6771d0b",
+      "title": "כאשר שחקני בינה מלאכותית נכנסים לכלכלה הריאלית: לקחים עבור וייטנאם - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU3JwSk93OU96WUlUcEx0cFpMMUU2RzBmS0lfSFJTSVU3NGxHbTBqZzVESG5UWTF2ankyUXI1UzdIUFU4TXVVLThpTXZkV0tRQTNFR2ltek1BOW9KZXJKV2Jrei1Eb1p3amoxamFHSG5pZVB3UnlBbVBjMmhiQUxmUnlmVEFETWdZWk5xZkROTThLdw?oc=5",
+      "category": "חדשנות ו-AI",
+      "source": "Vietnam.vn",
+      "published_at": "2026-11-29T05:29:46+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
       "id": "fe437be35b399d81d9c9c810",
       "title": "ניהול יזום של משאבי אנוש לצורך פיתוח (חלק 2): שימור עובדים, האתגר העומד מאחורי צמיחה. - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTjN5UVhpbmk2WFd1NmpHc0dwSlZ4OTdsYjJaaWd4bzRCcmtXQ3JrSlR6MGxFWE1VTm1xXzNmYlU3MVBadXc3Z3B5aGhoSjd3cjVBUjNvNHpGazl3T05xUTg5UEJDSnVwQ2ZSRG0wYWR5VWhMcFVVTWR0R0RFMFcyN09pYmRJNXNPYjlLZW9zNW9Vamk4OER1N0trOTVaX294LUJPeTlSemVlWno1bzlvX2wxT0pFVU1IanNNQjlzNC0?oc=5",
@@ -21,32 +31,12 @@
       "language": "he"
     },
     {
-      "id": "8c8eccdc88dd68165eaaeb22",
-      "title": "ה-AI נכנס לבניינים - והמחסור בטכנאים כבר משבש 68% מהארגונים - ביזפורטל",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSLUVxenBLSG1wRWJqa0swd1l5VDlUOU9DdTczbjdsMzRKQ0JMemRyTzlCcXRMWnBrdG42dkRDallTcmhwT3N4WjdFZjJNZklGMmZvY05qR2J0bnBkaWZRdTkxUkh6V0k?oc=5",
-      "category": "מנהיגות",
-      "source": "ביזפורטל",
-      "published_at": "2026-11-23T12:28:00+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
       "id": "5fb754feba9bd3b960beee04",
       "title": "התעשייה האווירית מקימה חטיבת בינה מלאכותית - Techtime",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tclNWV1JSaW01cGpobldUWUcxZGtTVG0yTjdqN2RmM0JCc3BDSDRTV2p1d0l4ZHlCSXZXZHpYSmtBZzc1WVhxQzlNRjUxblJQamVB?oc=5",
       "category": "חדשנות ו-AI",
       "source": "Techtime",
       "published_at": "2026-11-22T14:56:21+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
-      "id": "6c036f269e0a7f68110a8239",
-      "title": "21% מהסטארטאפים בישראל בונים בינה מלאכותית פיזית, יותר מבארה\"ב - ביזפורטל",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uWV9DcENLZFJUMUdpNjVfeGxKZFlkb1ExaHk1UkZEdE1HbFNaelRqLW9STUZQZW94MjlJUDVBNHdtSVdOb1ZVTVU2ZURnMFd4SldCWk1YaHZDandRXzlSQ1FsVGl1ajZB?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "ביזפורטל",
-      "published_at": "2026-11-18T08:00:00+00:00",
       "type": "external_article",
       "language": "he"
     },
@@ -61,8 +51,8 @@
       "language": "he"
     }
   ],
-  "updated_at": "2026-11-28T06:30:35.059773+00:00",
-  "attempted_at": "2026-11-28T06:30:35.059773+00:00",
+  "updated_at": "2026-11-29T06:24:31.222429+00:00",
+  "attempted_at": "2026-11-29T06:24:31.222429+00:00",
   "errors": [],
   "live": true,
   "refresh_interval_hours": 24
