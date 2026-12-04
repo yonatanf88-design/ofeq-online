@@ -1,42 +1,12 @@
 {
   "items": [
     {
-      "id": "ac22c3c9f83545685afe68ef",
-      "title": "דיון בפתרונות לקידום טרנספורמציה דיגיטלית בעסקים ובניית מפעלים חכמים. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnBXVkk5alp3MEk2enpXYjRSbm1FQTVxVlFTdkdMWldRSlZJWUl1Qm9DbW5IVlhYNElYaTMya0hrR0xpM1lpSXZkR0FTaV83d0xjeWZTbGRkRDFNc1VfU2FQRW5PUHptZjBLX1MxcWNaSEVhM29XcDlub3pBa0ZVR0tyYU5zZ3ZNWWdnQTdDUGpPbUFPcmFiNTFVT1VSLXdoaVpHdlZhWl82cGs4bHc?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-02T10:02:26+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
-      "id": "a02f4c4f946a0faecd07b2b1",
-      "title": "TH שולטת בבטיחות המזון לאורך כל שרשרת הערך. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVVkVHpkeVdHbDlvN2lhb2NqZHVhb25CRElTdjE4OGlJdXBUYUFGalRnVmJJVWhGaHFvTnBQRkl3SUhrekpSSEhYeVIwd3dId05JcWZEejRGdGZ2TFFGbloxS2VqM3M1XzRDOVNPbGtFQ01XQUItS25EUVdPdUFjczY5ZmZ1bUg2?oc=5",
-      "category": "תעשייה",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-02T01:03:35+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
       "id": "c1fe0e08630d514180ac583e",
       "title": "שינויים רבים בשיטות ניהול האיכות בבתי חולים. - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2RxOG5kWXotanpKSHA4Nm9pRjM4NjBRUFdZMTJZUEVlX2NyaTNjUXIwcXIwSmozdFc0S2ZxcWZhbTZwaFY3Q253a0dtT0hfOUkwUWtlRUlFSmgtaWt5MUp5bGFmTVdjYklZaW9YNjZpSWFtWkpTVWNFZXZoOWhmVVhSTEJJSlh1TXlIcUZ1UnY?oc=5",
       "category": "מנהיגות",
       "source": "Vietnam.vn",
       "published_at": "2026-12-01T14:50:48+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
-      "id": "5907385f30566b74427de134",
-      "title": "בקרת בטיחות מזון באמצעות ניהול שרשרת אספקה: כיוון חדש לארוחות נקיות ובטוחות. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcERMUnU1TUNXRGJGX3pyY3hOODhGUDhuVUxob2lkZFEtcnN3bHZiazBvTjh2b1BZRjdBbkFnQ243ZkFiUzFERldFVnAxWEhralJSelZjUERMTF9aMmVtQUx0MUZUNDZCdU00aVdkY1Z6Ym0yZnRValY2OTdlRk8yUmpfWG9mRkdiQ0xkT25vaHd5VGEyajV4OHRFMV9fa0RtOC0wNmVWbXZxR1JpSzZ4SnlZWjU?oc=5",
-      "category": "תעשייה",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-01T09:34:15+00:00",
       "type": "external_article",
       "language": "he"
     },
@@ -49,40 +19,10 @@
       "published_at": "2026-11-29T05:29:46+00:00",
       "type": "external_article",
       "language": "he"
-    },
-    {
-      "id": "9bd820b1508f66be60722ec5",
-      "title": "מהומה פנימית בתוך מחלקת ניהול התוכן של מטא. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUHY4U001enJTdldtWUE4UU5JaFVxcXdMazAyVXljRGNiNV9mblpLZklyQjdvYlVVU0xQYmg2U1E4bEh4dXg4V0ZadkxfTUZKV3JpSlZhdU9FUk5wNm9yN3lIZmstakl3RmpkNjVuTVhoNTRZOXNhd3hFcnMxZjlxU1JudVZkS1Na?oc=5",
-      "category": "מנהיגות",
-      "source": "Vietnam.vn",
-      "published_at": "2026-11-28T10:23:06+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
-      "id": "5fb754feba9bd3b960beee04",
-      "title": "התעשייה האווירית מקימה חטיבת בינה מלאכותית - Techtime",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tclNWV1JSaW01cGpobldUWUcxZGtTVG0yTjdqN2RmM0JCc3BDSDRTV2p1d0l4ZHlCSXZXZHpYSmtBZzc1WVhxQzlNRjUxblJQamVB?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "Techtime",
-      "published_at": "2026-11-22T08:00:00+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
-      "id": "4fa9427842b4eff09fccd89f",
-      "title": "התעשייה האווירית IAI תמנה סמנכ”ל וחבר הנהלה לתחום הבינה המלאכותית (AI) והדיגיטל - פאנדר",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vRzVWVVg5RUdNM1VHWmtiV0hRWEEyOWpmUjVUY0pGOU0zLWthcDdtQm1Wb1U2R3JLQ25ub0p5aXFRNXQxLTh1MkFQWnBGZy03?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "פאנדר",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "type": "external_article",
-      "language": "he"
     }
   ],
-  "updated_at": "2026-12-03T07:49:20.725061+00:00",
-  "attempted_at": "2026-12-03T07:49:20.725061+00:00",
+  "updated_at": "2026-12-04T06:33:28.694595+00:00",
+  "attempted_at": "2026-12-04T06:33:28.694595+00:00",
   "errors": [],
   "live": true,
   "refresh_interval_hours": 24
