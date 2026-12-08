@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "d101f55aefa33abfd02cf9be",
+      "title": "מהוצאה תפעולית למנוע רווח: מערכת ניהול הנכסים שחוסכת לחברות תשתיות ותעשייה מיליונים - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TZTgtdldyZTJMVWRaZzQzTXdyQVh4aWNEWGxBelpkanFBbG1QSV9tSGVfZlFCbmppSnJNN0ZKQkFzSmhTTTR1RTI2Q0Q0NUdYWmh1RnhEZjI2Zw?oc=5",
+      "category": "כספים",
+      "source": "כלכליסט",
+      "published_at": "2026-12-07T07:20:00+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
       "id": "1148b2fb31d3578dfe23fb9c",
       "title": "מנהל מחלקת קופות הגמל לשעבר ברשות שוק ההון מבקש לקצר את תקופת הצינון – ולהצטרף למגדל - כלכליסט",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRNlVmUXJZdDlJNy0wcEc0enRKOXlEWWxKSDlyLUZMMm5GWFU5YlIyOVVfZncza0otRTFiOFU3dlJLeFhZdk9LaWFZNlRYYXdBWm1nTXByRThTbldjeklNcXdDNA?oc=5",
@@ -21,16 +31,6 @@
       "language": "he"
     },
     {
-      "id": "a02f4c4f946a0faecd07b2b1",
-      "title": "TH שולטת בבטיחות המזון לאורך כל שרשרת הערך. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVVkVHpkeVdHbDlvN2lhb2NqZHVhb25CRElTdjE4OGlJdXBUYUFGalRnVmJJVWhGaHFvTnBQRkl3SUhrekpSSEhYeVIwd3dId05JcWZEejRGdGZ2TFFGbloxS2VqM3M1XzRDOVNPbGtFQ01XQUItS25EUVdPdUFjczY5ZmZ1bUg2?oc=5",
-      "category": "תעשייה",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-02T01:03:35+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
       "id": "02d793c5a479d0fffa6d4e14",
       "title": "מיליון משרות על הכוונת - אבל מהפכת שוק העבודה מתרחשת דווקא מחוץ להייטק - ביזפורטל",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwSld3UmlyRDNEdHIzUVZ4MHBBM0pPLXg4TVE3enFDbXJvMjFfSl9Hd2xWRzJtTU1PVDB1VGRYQkpaeENHRG03empxSHhZMTl4NFpZY1RUSHU4Y1dvam5ra3RZd0UwYnNmRFpzUkl4aFlvZw?oc=5",
@@ -41,8 +41,8 @@
       "language": "he"
     }
   ],
-  "updated_at": "2026-12-07T06:52:42.594204+00:00",
-  "attempted_at": "2026-12-07T06:52:42.594204+00:00",
+  "updated_at": "2026-12-08T06:29:48.122648+00:00",
+  "attempted_at": "2026-12-08T06:29:48.122648+00:00",
   "errors": [],
   "live": true,
   "refresh_interval_hours": 24
