@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "6ec8d1baa46f6fe31ecad3d3",
+      "title": "האם סטודנטים של Tho יכולים להקים עסק עם פלטפורמת בינה מלאכותית לניטור בטיחות הייצור? - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOE4zYzBQUHhocl9UUmhIa1B0Y25LY2Jwb01oM1F5WXFfUG00by1MUnFPUjNNajVPWXdldXBudldQU3lBMDlvTHhFNWFHVGFOeEVzSGJiNWFxOWUwOHhVUzZpQlBENWZ2NEZXNEFMQnRXOGUyYi16eVBQd0ZxQ2lHSkxOeGhIZzc5eGhDSDBCYXBsY0JFS2FiMlpfVXVEQQ?oc=5",
+      "category": "חדשנות ו-AI",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-10T18:32:36+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
       "id": "cc4007be3cdacebcf87c7032",
       "title": "התוכנית היא לספק תמיכה של עד 100 מיליארד וונד עבור כל פרויקט מפתח בטכנולוגיה דיגיטלית, פרויקט שבבי מוליכים למחצה ופרויקט מרכז נתונים של בינה מלאכותית. - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOXBZQ2xDR05YVkdFRDNMYjZTTXBrUFpSdlVmOGVyZjNfNWNfZm9wWi1jVHN0MGVYLTNuSmtIQnRVTUNKSmFWaWFpaGR5eW10allVb04tNGRXUlVRaG01SmNUOVZRVGJKQVltQ2RHRXpldmpXYnRoU2FveTBnVGdyZHRnbmxpdUZVSDBFdnFTbC11WmplQWNvc0Q0bkdZYlJVUEtOTXRuZHNkZGdubERPRzY3aHJ5eTZyTGc1VUNTN0dMNjZW?oc=5",
@@ -19,21 +29,13 @@
       "published_at": "2026-12-07T07:20:00+00:00",
       "type": "external_article",
       "language": "he"
-    },
-    {
-      "id": "be7c920ad7a627b1d3532243",
-      "title": "אימוץ מגמות בינה מלאכותית, יצירת התקדמויות חדשות עבור תעשיית המוליכים למחצה. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWpjTW5uX2hjY29ZUEE2ZFljX00yV1hfVml5ZjBRN1c1MmRZaEtQOXNOZFZKcE8yZVZqeVdHa0pBMHh4UnNpMXVIcVRkX0VxZ2JIWGQzbmFTSk5aUnRrU0NybUM3MkRJbTRSaS01UDBQRlMzQ3Q5eGdrcGxoaDF1MmltYjFVdDFfWFJrYTFOUkRrNXN4emU3VQ?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-04T13:23:50+00:00",
-      "type": "external_article",
-      "language": "he"
     }
   ],
-  "updated_at": "2026-12-10T07:17:33.171239+00:00",
-  "attempted_at": "2026-12-10T07:17:33.171239+00:00",
-  "errors": [],
+  "updated_at": "2026-12-11T07:11:55.255455+00:00",
+  "attempted_at": "2026-12-11T07:11:55.255455+00:00",
+  "errors": [
+    "מצוינות תפעולית: HTTPError"
+  ],
   "live": true,
   "refresh_interval_hours": 24
 }
