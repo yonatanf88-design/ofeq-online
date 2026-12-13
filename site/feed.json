@@ -31,9 +31,11 @@
       "language": "he"
     }
   ],
-  "updated_at": "2026-12-12T06:56:10.597673+00:00",
-  "attempted_at": "2026-12-12T06:56:10.597673+00:00",
-  "errors": [],
+  "updated_at": "2026-12-13T07:26:02.045098+00:00",
+  "attempted_at": "2026-12-13T07:26:02.045098+00:00",
+  "errors": [
+    "קריירה: HTTPError"
+  ],
   "live": true,
   "refresh_interval_hours": 24
 }
