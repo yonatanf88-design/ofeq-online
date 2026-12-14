@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "id": "6ec8d1baa46f6fe31ecad3d3",
-      "title": "האם סטודנטים של Tho יכולים להקים עסק עם פלטפורמת בינה מלאכותית לניטור בטיחות הייצור? - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOE4zYzBQUHhocl9UUmhIa1B0Y25LY2Jwb01oM1F5WXFfUG00by1MUnFPUjNNajVPWXdldXBudldQU3lBMDlvTHhFNWFHVGFOeEVzSGJiNWFxOWUwOHhVUzZpQlBENWZ2NEZXNEFMQnRXOGUyYi16eVBQd0ZxQ2lHSkxOeGhIZzc5eGhDSDBCYXBsY0JFS2FiMlpfVXVEQQ?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-10T18:32:36+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
       "id": "2fb3d84b6dda97627e840666",
       "title": "מחלקת המשטרה הכלכלית מגבירה את בדיקות בטיחות המזון כהכנה לפסטיבל הפרחים ה-11 של דה לאט. - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTEFkWm84SGVuMTJwNlpRbTFPSXYyZEttV2NnUkdxbkJUeDRtSHc2Ymh4NDdYN1JrbG1sa0MwRVZWQzFub1VoemhrR2RfUnR5Rl90aXgtWEtSTjNwR3BwZ1VmRk1rMjFXNHc4RTdObFkzMHp6UFNSZmxIS1NIcEZhUEs3NllrUF9rcTNHN0NKUHBndTJ4MVZoRVNCcTZ6VUlIV1g2eW1CbWU5X0UwWWhHOVVDZzg2a3ZjOTlYR240bC03U2M?oc=5",
@@ -31,10 +21,10 @@
       "language": "he"
     }
   ],
-  "updated_at": "2026-12-13T07:26:02.045098+00:00",
-  "attempted_at": "2026-12-13T07:26:02.045098+00:00",
+  "updated_at": "2026-12-14T07:34:53.367639+00:00",
+  "attempted_at": "2026-12-14T07:34:53.367639+00:00",
   "errors": [
-    "קריירה: HTTPError"
+    "חדשנות ו-AI: HTTPError"
   ],
   "live": true,
   "refresh_interval_hours": 24
