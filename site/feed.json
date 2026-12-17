@@ -11,6 +11,16 @@
       "language": "he"
     },
     {
+      "id": "9997b62d55738b04b01e1447",
+      "title": "העלאת תקני בטיחות המזון בתעשיית החלב. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWlhIOVpBbjlBcWxVUGVMS3p0eFU3M1ZLbHl2VDVjVUNtZ3VZVE5ibnowNTJ5T2F4VE51S25EcEJUdnQzeUlMNEFFMzMzcUEtZFVfOVZpUm9QejhMR1p4bGpSMFJGeGRycUVkYkg5MUJaTGJHak5oczh0VWJsdjdYeFI3VDVJYjBBMHc?oc=5",
+      "category": "תעשייה",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
       "id": "d101f55aefa33abfd02cf9be",
       "title": "מהוצאה תפעולית למנוע רווח: מערכת ניהול הנכסים שחוסכת לחברות תשתיות ותעשייה מיליונים - כלכליסט",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TZTgtdldyZTJMVWRaZzQzTXdyQVh4aWNEWGxBelpkanFBbG1QSV9tSGVfZlFCbmppSnJNN0ZKQkFzSmhTTTR1RTI2Q0Q0NUdYWmh1RnhEZjI2Zw?oc=5",
@@ -19,11 +29,23 @@
       "published_at": "2026-12-07T07:20:00+00:00",
       "type": "external_article",
       "language": "he"
+    },
+    {
+      "id": "fb5efcfbc6d8abed3a67ab53",
+      "title": "האנוי מקדמת חקלאות חלב ירוקה, תוך הסתגלות לשינויי האקלים. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQenNCbHJuN0diT3dmdlE3cHUzN1pTYUNkaGtqaHZPUktVb2xIQnczbFlEVkozY09udURweENHNWIzRThDck83VzRSc0pxQTdhc19JSUFqcXh1UGR1WmhRMDFwQ20xUFlUTkw2ZVU1Wkw4amRDZVdmR0t2Umcyb3V5cVV6X3FkSWRUV3VMTHV0VVYtRkxjUUdkeXV3?oc=5",
+      "category": "תעשייה",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "type": "external_article",
+      "language": "he"
     }
   ],
-  "updated_at": "2026-12-16T06:13:53.888286+00:00",
-  "attempted_at": "2026-12-16T06:13:53.888286+00:00",
-  "errors": [],
+  "updated_at": "2026-12-17T06:15:07.819551+00:00",
+  "attempted_at": "2026-12-17T06:15:07.819551+00:00",
+  "errors": [
+    "מצוינות תפעולית: HTTPError"
+  ],
   "live": true,
   "refresh_interval_hours": 24
 }
