@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "id": "00da21ce8b8ffb39e7f963f4",
+      "title": "רק 59 עובדים פוטרו: המהלך הדרמטי שעשוי לשנות את שירות המדינה - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hQ0JVcUFXS1pLdDcxeWhQdHNIaXBJXy1QU2lfalBKWkhFTHpQZnplVzJEYnNOcTNHYmlwUTZEV1Y5dEVKRGJXaHViczBoaTVfdXBXRzVJSGlpR2Y5ejlF?oc=5",
+      "category": "מנהיגות",
+      "source": "אייס",
+      "published_at": "2026-12-22T05:55:00+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
+      "id": "58cc1a58068b8d31dbd0d939",
+      "title": "יונדאי גייסה 1.3 מיליארד דולר בחוב מגובה שבבי AI לבניית מפעל מחשוב - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBadjBWTWF0ZkFsaDAwNmI3c0dWX3JaU3p1RzllWlRwR21qU212LU5OLTd2bHZvMnR1RDVndkxPX0I5NEl1SERkRklvNnFzRXFhWEhaZFB0dUxpaUpYNjUtODVR?oc=5",
+      "category": "חדשנות ו-AI",
+      "source": "ביזפורטל",
+      "published_at": "2026-12-22T03:14:00+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
       "id": "2cc4b3fd2920a00ab9911b3b",
       "title": "זיכרון ואחסון - בסיס איתן ל-Edge AI ו-IPC בתעשייה הוייטנאמית. - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdDluSUhxbllmYmpiUlRQdk40RG9DMXZscW5Ra0NKcnExdWxDcGlCZzAyNW9oVG1BUF9EbWg5T2lBTC16VnA3MjRzSC11VkpvcUs1Nk9BM3ZRY3JxNmQydzNTUkc1c3FYWUIza1k3b1c0dmJOalNXYm1SZU10OGYydjd2SHZneG5UYzdETDM3MHEzMzNuU0h2anViUW5DQWZkeVJ5bmZKODZDRWJD?oc=5",
@@ -9,30 +29,10 @@
       "published_at": "2026-12-17T10:14:01+00:00",
       "type": "external_article",
       "language": "he"
-    },
-    {
-      "id": "0c9f7cc1e99340efb123d7e3",
-      "title": "Claude ייצור לכם ווידג'טים אישיים לאייפון ולאנדרואיד בלי לכתוב קוד - HWzone",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vWkREckVVZTJNOEpKSHd0SS1kcVY1dHd6UUM2X1pOenhHaXNNYVJ1WXdkZ1JBSURaX1FWc1hGdmlYSndpeDlpbU1PSmgxUHEzR1F4WDJkOVVYbmFPM0tGRFd4a0RnWWF1b0E?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "HWzone",
-      "published_at": "2026-12-15T13:00:00+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
-      "id": "9997b62d55738b04b01e1447",
-      "title": "העלאת תקני בטיחות המזון בתעשיית החלב. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWlhIOVpBbjlBcWxVUGVMS3p0eFU3M1ZLbHl2VDVjVUNtZ3VZVE5ibnowNTJ5T2F4VE51S25EcEJUdnQzeUlMNEFFMzMzcUEtZFVfOVZpUm9QejhMR1p4bGpSMFJGeGRycUVkYkg5MUJaTGJHak5oczh0VWJsdjdYeFI3VDVJYjBBMHc?oc=5",
-      "category": "תעשייה",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "type": "external_article",
-      "language": "he"
     }
   ],
-  "updated_at": "2026-12-21T13:27:49.433057+00:00",
-  "attempted_at": "2026-12-21T13:27:49.433057+00:00",
+  "updated_at": "2026-12-22T12:55:36.227295+00:00",
+  "attempted_at": "2026-12-22T12:55:36.227295+00:00",
   "errors": [],
   "live": true,
   "refresh_interval_hours": 24
