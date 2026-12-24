@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "f9739702466f27c61565e28b",
+      "title": "השקעה של 50 מיליון: רובוטים דמויי אדם ייכנסו למפעלים בצפון - ביזנעס",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQU2NnUmFxXy1HbFpBZ3E2VkdjS1NZZEJORW40QmpCdnpCV2psTk44RE5ST2VqVlpVLWxtS0RPMW5uazJHQVFMQzJhbzdpY3A5VGdGMG81R2ZiNDRfRjU0QlM3WUNZQldxZ3hmWjlfN0tnOHhFem8zYzkxbTlYdTRESFhZUnJiQ1ZVQkQ4ODFSbms3eGk5OXNPRFJTb09UQ09mZ3JWMTVxalp2RXdsbkhLWmRSTkZSWEg0eEtjVWREZ1gzQ2FWd1NQX2g3bHNDLXN6Nl9qalMyZHY1aTBYelphSTQ0emtBWG5rOHE2ZTNuZVpveHJEZFNrTDZDNmZmWTNwNzVDUWxTeGdsTlFaaWJIY0ZrMW8zVl94X3F1VWFrOFBqUV93cmtvdFZCLVpyM3lsZ0NPTFZISjZGV1hLZHc?oc=5",
+      "category": "חדשנות ו-AI",
+      "source": "ביזנעס",
+      "published_at": "2026-12-23T13:58:57+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
       "id": "00da21ce8b8ffb39e7f963f4",
       "title": "רק 59 עובדים פוטרו: המהלך הדרמטי שעשוי לשנות את שירות המדינה - אייס",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hQ0JVcUFXS1pLdDcxeWhQdHNIaXBJXy1QU2lfalBKWkhFTHpQZnplVzJEYnNOcTNHYmlwUTZEV1Y5dEVKRGJXaHViczBoaTVfdXBXRzVJSGlpR2Y5ejlF?oc=5",
@@ -29,20 +39,10 @@
       "published_at": "2026-12-15T13:00:00+00:00",
       "type": "external_article",
       "language": "he"
-    },
-    {
-      "id": "7e33a90dcc8ef9b6aaf31b8d",
-      "title": "בינה מלאכותית משנה את שוק העבודה: למה צעירים צריכים להתכונן? - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1FzWXBTTmwxTktmanBjbUF2eWF3LVE1a2pkMEFSQTlzY3RhN1dfM3M1SEpHNjRicjlXaEhwcVhfUnZqNEJlaG4wZk1YMG9tUTl3NnVIOWVoRzd0M0hSaE1qY2dmeUNJWVRCUUU1Y2FMa3BrNVpyZ2xCeFdBOG9nd0JUbk1TbWFkeTZDOTR1MW80NWJhR2hrUnRReXpLQQ?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-14T03:19:13+00:00",
-      "type": "external_article",
-      "language": "he"
     }
   ],
-  "updated_at": "2026-12-23T12:37:16.025733+00:00",
-  "attempted_at": "2026-12-23T12:37:16.025733+00:00",
+  "updated_at": "2026-12-24T12:44:54.290337+00:00",
+  "attempted_at": "2026-12-24T12:44:54.290337+00:00",
   "errors": [],
   "live": true,
   "refresh_interval_hours": 24
