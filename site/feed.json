@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "4bbc1ed5ba3b997e502c10d3",
+      "title": "התעשייה האווירית והטכניון יפתחו בחיפה שיטות לאימות מערכות AI - Gadgety",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42eDZpZFBTN3BCMHVEZFZJMGJxbGoyYlNXTGh5Q1BGUmxBWDdhTkF6NG96NmpUdXc3akVHbXU2WGQ5RmxyWkQ1XzlIaXVyc1F6aHNhdmN1V2J5ZE9ESGlDYUFPSXpYMDFvTlE?oc=5",
+      "category": "חדשנות ו-AI",
+      "source": "Gadgety",
+      "published_at": "2026-12-29T14:08:44+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
       "id": "52c463432431f38b5149a3b2",
       "title": "הו צ'י מין סיטי צופה כי תצטרך לגייס עד 345,000 עובדים בשנת 2027. - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaEVUTHY3RjctSzFTTkhvM0hqZGNpeHRXRVV3aXZzZ3RBUGJ3azNDd3M3WHVMVGt3dmRTOHd4dUNBeDN5a28yQlFHZXVDQkNkdExiX24wX19iWldoeFZ2U2FmNGZaNDBod1FkMW1oYWN4RmpwbDVlRl9JUEJ2aU40eUtNR09vVUk5d295Vm9KS1E1UTVOcWlBTUtMT1VRZ28?oc=5",
@@ -61,9 +71,11 @@
       "language": "he"
     }
   ],
-  "updated_at": "2026-12-29T13:52:53.036753+00:00",
-  "attempted_at": "2026-12-29T13:52:53.036753+00:00",
-  "errors": [],
+  "updated_at": "2026-12-30T13:05:06.677141+00:00",
+  "attempted_at": "2026-12-30T13:05:06.677141+00:00",
+  "errors": [
+    "כספים: HTTPError"
+  ],
   "live": true,
   "refresh_interval_hours": 24
 }
