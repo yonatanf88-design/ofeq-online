@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "id": "1da4f7f2e745ed078789dc9a",
+      "title": "אילו הכנות עסקים צריכים לעשות לקראת גל הבינה המלאכותית בתעשייה? - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2daU3FyZkVSbm1Ed1dfSFBuN3pFbmo4VWdkV2E5TUJSUGhtY24xcUdPdmJOX29zcVB3OUQzdkZoY2lLajVxS1BtYWdIWXdmdmNYMnYzY0t5Q0dkU2FqOXdvVDZ1MHNva2I2ZU1VS0FBMmdSdWFOUENCQ28wQlgzaUtUMWpDMDY0RUhxVmV4bjY?oc=5",
+      "category": "חדשנות ו-AI",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-31T07:28:23+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
+      "id": "416269fad58e1f1577047daa",
+      "title": "הפריפריה הופכת למעבדת הטכנולוגיה של ישראל - Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GcDNoMEFqZ0p4ajdTcExWdE14SURuUGhEcFcxZ1NHRnJ4ZW9KSGRIMEotWndDY08tU1FUeGxGdTZPWlp1T21nZ1I0blR2b1l5MTBMYw?oc=5",
+      "category": "חדשנות ו-AI",
+      "source": "Israel Defense",
+      "published_at": "2026-12-31T06:46:59+00:00",
+      "type": "external_article",
+      "language": "he"
+    },
+    {
       "id": "4bbc1ed5ba3b997e502c10d3",
       "title": "התעשייה האווירית והטכניון יפתחו בחיפה שיטות לאימות מערכות AI - Gadgety",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42eDZpZFBTN3BCMHVEZFZJMGJxbGoyYlNXTGh5Q1BGUmxBWDdhTkF6NG96NmpUdXc3akVHbXU2WGQ5RmxyWkQ1XzlIaXVyc1F6aHNhdmN1V2J5ZE9ESGlDYUFPSXpYMDFvTlE?oc=5",
@@ -27,16 +47,6 @@
       "category": "מנהיגות",
       "source": "Vietnam.vn",
       "published_at": "2026-12-26T08:00:00+00:00",
-      "type": "external_article",
-      "language": "he"
-    },
-    {
-      "id": "0cb0504da38355d38d873ae5",
-      "title": "כיצד בינה מלאכותית מעצבת מחדש את הכלכלה הסינית? - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0VMLUEzdVpjbjNqMGI5dmxHTXo5VWFRNldqUWVRQXkzTm1kdU9YUmp6N1V3bXBISWhfZnc4NjRzSVhRa0pwSGpZS25fVEZzXzAxQnZWNWE2SkVhdW9HZE9uODZHQXFVVjB2dzloOGg3THJmck9TV0V6YjVBcWphZGMtRkQ?oc=5",
-      "category": "חדשנות ו-AI",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-25T14:15:15+00:00",
       "type": "external_article",
       "language": "he"
     },
@@ -71,11 +81,9 @@
       "language": "he"
     }
   ],
-  "updated_at": "2026-12-30T13:05:06.677141+00:00",
-  "attempted_at": "2026-12-30T13:05:06.677141+00:00",
-  "errors": [
-    "כספים: HTTPError"
-  ],
+  "updated_at": "2026-12-31T13:25:26.422248+00:00",
+  "attempted_at": "2026-12-31T13:25:26.422248+00:00",
+  "errors": [],
   "live": true,
   "refresh_interval_hours": 24
 }
